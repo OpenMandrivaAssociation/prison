@@ -17,6 +17,8 @@ BuildRequires:	cmake(ECM)
 # The KDE 5 cmake macro is shipped by this subpackage, not the main ECM package.
 BuildRequires:	extra-cmake-modules-plasma5
 BuildRequires:	cmake(Qt5Multimedia)
+# The QML plugin is not built without Quick, and the library package lists it.
+BuildRequires:	cmake(Qt5Quick)
 BuildRequires:	pkgconfig(libqrencode)
 BuildRequires:	pkgconfig(libdmtx)
 BuildRequires:	cmake(Qt5Core)
