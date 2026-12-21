@@ -10,7 +10,9 @@ Version:	5.116.0
 License:	MIT
 Url:		https://projects.kde.org/projects/kdesupport/prison
 Source0:	http://download.kde.org/%{stable}/frameworks/%(echo %{version} |cut -d. -f1-2)/%{name}-%{version}.tar.xz
-Release:	1
+# ZXing 3 removed DecodeHints, Result, and BarcodeFormats::all().
+Patch0:	prison-5.116.0-zxing-3.patch
+Release:	2
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(Qt5Multimedia)
 BuildRequires:	pkgconfig(libqrencode)
