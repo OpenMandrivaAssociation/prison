@@ -14,7 +14,7 @@ Source0:	http://download.kde.org/%{stable}/frameworks/%(echo %{version} |cut -d.
 Patch0:	prison-5.116.0-zxing-3.patch
 Release:	2
 BuildRequires:	cmake(ECM)
-# %cmake_kde5 is in this subpackage, not the main ECM package.
+# The KDE 5 cmake macro is shipped by this subpackage, not the main ECM package.
 BuildRequires:	extra-cmake-modules-plasma5
 BuildRequires:	cmake(Qt5Multimedia)
 BuildRequires:	pkgconfig(libqrencode)
